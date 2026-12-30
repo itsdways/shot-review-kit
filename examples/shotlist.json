@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "title": "Moonlit garden — illustrative capture plan",
+  "shots": [
+    {
+      "id": "arrival",
+      "title": "Follow the little explorer",
+      "source": "media/garden.mp4",
+      "kind": "animation",
+      "build": "synthetic-demo-v1",
+      "in_ms": 100,
+      "out_ms": 2300,
+      "camera": "Side view, stay at the explorer's height.",
+      "audio_note": "No audio in this sample. Plan soft footsteps and breeze.",
+      "transition": "Cut to closer composition."
+    },
+    {
+      "id": "reveal",
+      "title": "Warm lantern at the lookout",
+      "source": "media/lookout.mp4",
+      "kind": "concept",
+      "in_ms": 500,
+      "out_ms": 2500,
+      "camera": "Hold the silhouette against the blue sky.",
+      "audio_note": "No audio in this sample; optional ambience.",
+      "transition": "End with a hold."
+    }
+  ]
+}

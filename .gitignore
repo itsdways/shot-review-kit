@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+examples/media/
+review/
+demo-review/
+.DS_Store
+demo-review*/
+.playwright-cli/
